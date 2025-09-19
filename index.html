@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <script src="https://static.readdy.ai/static/e.js"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tybu Global - Music, Education & Artist Development Platform</title>
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#3b82f6',
+                        secondary: '#8b5cf6'
+                    },
+                    borderRadius: {
+                        'none': '0px',
+                        'sm': '4px',
+                        DEFAULT: '8px',
+                        'md': '12px',
+                        'lg': '16px',
+                        'xl': '20px',
+                        '2xl': '24px',
+                        '3xl': '32px',
+                        'full': '9999px',
+                        'button': '8px'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        :where([class^="ri-"])::before {
+            content: "\f3c2";
+        }
+    </style>
+</head>
+
+<body class="bg-white">
+    <!-- Header -->
+    <header class="w-full bg-white shadow-sm border-b border-gray-100 sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <!-- Logo -->
+                <div class="flex items-center">
+                    <h1 class="text-2xl font-['Pacifico'] text-primary">Tybu Global</h1>
+                </div>
+
+                <!-- Main Navigation -->
+                <nav class="hidden md:flex items-center space-x-8">
+                    <a href="#" class="text-gray-700 hover:text-primary transition-colors">Shop</a>
+                    <a href="#" class="text-gray-700 hover:text-primary transition-colors">Sounds</a>
+                    <a href="#" class="text-gray-700 hover:text-primary transition-colors">Education</a>
+                    <a href="#" class="text-gray-700 hover:text-primary transition-colors">Submit Music</a>
+                    <a href="#" class="text-gray-700 hover:text-primary transition-colors">Account</a>
+                </nav>
+
+                <!-- Right Side -->
+                <div class="flex items-center space-x-4">
+                    <!-- Search -->
+                    <div class="relative hidden lg:block">
+                        <input type="text" placeholder="Search products, sounds..." class="w-64 pl-10 pr-4 py-2 border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent text-sm">
+                        <div class="absolute left-3 top-1/2 transform -translate-y-1/2 w-4 h-4 flex items-center justify-center">
+                            <i class="ri-search-line text-gray-400 text-sm"></i>
+                        </div>
+                    </div>
+
+                    <!-- Language/Currency -->
+                    <div class="hidden md:flex items-center space-x-2">
+                        <select class="border border-gray-200 rounded px-3 py-1 text-sm focus:outline-none focus:ring-2 focus:ring-primary pr-8">
+                            <option>EN / USD</option>
+                            <option>ES / EUR</option>
+                            <option>JP / JPY</option>
+                        </select>
+                    </div>
+
+                    <!-- Cart -->
+                    <button class="relative p-2 text-gray-700 hover:text-primary transition-colors">
+                        <div class="w-6 h-6 flex items-center justify-center">
+                            <i class="ri-shopping-cart-line text-lg"></i>
+                        </div>
+                        <span class="absolute -top-1 -right-1 bg-primary text-white text-xs rounded-full w-5 h-5 flex items-center justify-center">3</span>
+                    </button>
+
+                    <!-- Mobile Menu -->
+                    <button class="md:hidden p-2 text-gray-700">
+                        <div class="w-6 h-6 flex items-center justify-center">
+                            <i class="ri-menu-line text-lg"></i>
+                        </div>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative w-full h-screen bg-cover bg-center bg-no-repeat overflow-hidden" style="background-image: url('https://readdy.ai/api/search-image?query=modern%20music%20studio%20with%20professional%20equipment%2C%20synthesizers%2C%20mixing%20console%2C%20atmospheric%20lighting%2C%20clean%20minimalist%20design%2C%20left%20side%20has%20subtle%20gradient%20overlay%20for%20text%20readability%2C%20right%20side%20shows%20detailed%20studio%20equipment%2C%20cinematic%20quality%2C%20high-end%20production%20environment%2C%20warm%20ambient%20lighting%20creating%20perfect%20contrast&width=1920&height=1080&seq=hero001&orientation=landscape')">
+        <div class="absolute inset-0 bg-gradient-to-r from-white/95 via-white/80 to-transparent"></div>
+        <div class="relative w-full h-full flex items-center">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
+                <div class="max-w-2xl">
+                    <h1 class="text-5xl lg:text-6xl font-bold text-gray-900 leading-tight mb-6">
+                        Your Gateway to
+                        <span class="text-primary">Music Excellence</span>
+                    </h1>
+                    <p class="text-xl text-gray-700 mb-8 leading-relaxed">
+                        Discover premium sounds, learn from industry professionals, and showcase your talent on the world's most comprehensive music platform.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <button class="bg-primary text-white px-8 py-4 !rounded-button font-semibold hover:bg-blue-600 transition-colors whitespace-nowrap">
+                            Explore Store
+                        </button>
+                        <button class="border-2 border-primary text-primary px-8 py-4 !rounded-button font-semibold hover:bg-primary hover:text-white transition-colors whitespace-nowrap">
+                            Submit Your Music
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content Grid -->
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">Everything You Need to Create</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">From professional sound packs to world-class education, we provide the tools and knowledge to elevate your music career.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Music Store -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow">
+                    <div class="h-48 bg-cover bg-center" style="background-image: url('https://readdy.ai/api/search-image?query=premium%20music%20albums%20and%20vinyl%20records%20display%2C%20modern%20clean%20aesthetic%2C%20professional%20product%20photography%2C%20minimalist%20background%2C%20high-quality%20music%20merchandise%2C%20elegant%20presentation%2C%20studio%20lighting%2C%20contemporary%20design&width=400&height=300&seq=store001&orientation=landscape')"></div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Music Store</h3>
+                        <p class="text-gray-600 mb-4">Digital releases, vinyl, merchandise and exclusive limited editions from top artists worldwide.</p>
+                        <button class="w-full bg-primary text-white py-3 !rounded-button font-semibold hover:bg-blue-600 transition-colors whitespace-nowrap">
+                            Browse Music
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Sound Packs -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow">
+                    <div class="h-48 bg-cover bg-center" style="background-image: url('https://readdy.ai/api/search-image?query=professional%20audio%20waveforms%20and%20sound%20visualization%2C%20colorful%20frequency%20spectrum%2C%20digital%20audio%20workstation%20interface%20elements%2C%20modern%20music%20production%20graphics%2C%20clean%20tech%20aesthetic%2C%20vibrant%20sound%20waves%2C%20studio%20quality%20visualization&width=400&height=300&seq=sounds001&orientation=landscape')"></div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Sound Packs & Instruments</h3>
+                        <p class="text-gray-600 mb-4">Premium samples, loops, MIDI files and virtual instruments crafted by industry professionals.</p>
+                        <button class="w-full bg-secondary text-white py-3 !rounded-button font-semibold hover:bg-purple-600 transition-colors whitespace-nowrap">
+                            Explore Sounds
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Education -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow">
+                    <div class="h-48 bg-cover bg-center" style="background-image: url('https://readdy.ai/api/search-image?query=online%20music%20education%20setup%2C%20professional%20instructor%20teaching%20music%20production%2C%20modern%20classroom%20with%20digital%20equipment%2C%20learning%20environment%2C%20educational%20technology%2C%20inspiring%20academic%20atmosphere%2C%20clean%20contemporary%20design&width=400&height=300&seq=education001&orientation=landscape')"></div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Online Courses</h3>
+                        <p class="text-gray-600 mb-4">Learn from Grammy-winning producers, songwriters and industry experts through interactive video lessons.</p>
+                        <button class="w-full bg-green-600 text-white py-3 !rounded-button font-semibold hover:bg-green-700 transition-colors whitespace-nowrap">
+                            Start Learning
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Artist Submissions -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow">
+                    <div class="h-48 bg-cover bg-center" style="background-image: url('https://readdy.ai/api/search-image?query=artist%20recording%20in%20professional%20studio%2C%20musician%20with%20headphones%2C%20creative%20music%20production%20environment%2C%20inspiring%20workspace%2C%20modern%20recording%20setup%2C%20artistic%20atmosphere%2C%20professional%20music%20creation%20scene&width=400&height=300&seq=submit001&orientation=landscape')"></div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Artist Submissions</h3>
+                        <p class="text-gray-600 mb-4">Submit your demos and get discovered by our A&R team. Join our roster of talented artists.</p>
+                        <button class="w-full bg-orange-600 text-white py-3 !rounded-button font-semibold hover:bg-orange-700 transition-colors whitespace-nowrap">
+                            Submit Demo
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products Carousel -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between mb-12">
+                <div>
+                    <h2 class="text-3xl font-bold text-gray-900 mb-2">Trending Now</h2>
+                    <p class="text-gray-600">Discover the hottest releases and most popular sound packs</p>
+                </div>
+
+                <!-- Category Tabs -->
+                <div class="flex bg-gray-100 rounded-full p-1">
+                    <button class="px-6 py-2 rounded-full bg-primary text-white text-sm font-medium transition-colors whitespace-nowrap">All</button>
+                    <button class="px-6 py-2 rounded-full text-gray-600 hover:text-primary text-sm font-medium transition-colors whitespace-nowrap">Music</button>
+                    <button class="px-6 py-2 rounded-full text-gray-600 hover:text-primary text-sm font-medium transition-colors whitespace-nowrap">Sounds</button>
+                    <button class="px-6 py-2 rounded-full text-gray-600 hover:text-primary text-sm font-medium transition-colors whitespace-nowrap">Courses</button>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Product 1 -->
+                <div class="bg-white border border-gray-200 rounded-xl overflow-hidden hover:shadow-lg transition-shadow">
+                    <div class="h-48 bg-cover bg-center" style="background-image: url('https://readdy.ai/api/search-image?query=electronic%20music%20album%20cover%20design%2C%20futuristic%20digital%20art%2C%20neon%20colors%2C%20abstract%20geometric%20patterns%2C%20modern%20electronic%20music%20aesthetic%2C%20professional%20album%20artwork%2C%20vibrant%20energy%2C%20contemporary%20design&width=300&height=300&seq=product001&orientation=squarish')"></div>
+                    <div class="p-4">
+                        <h3 class="font-semibold text-gray-900 mb-1">Future Bass Essentials</h3>
+                        <p class="text-sm text-gray-600 mb-2">By Marcus Chen</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-lg font-bold text-primary">$29.99</span>
+                            <button class="bg-primary text-white px-4 py-2 !rounded-button text-sm font-medium hover:bg-blue-600 transition-colors whitespace-nowrap">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="bg-white border border-gray-200 rounded-xl overflow-hidden hover:shadow-lg transition-shadow">
+                    <div class="h-48 bg-cover bg-center" style="background-image: url('https://readdy.ai/api/search-image?query=hip%20hop%20beats%20and%20drums%2C%20urban%20music%20production%2C%20professional%20studio%20equipment%2C%20modern%20rap%20music%20aesthetic%2C%20dark%20moody%20atmosphere%2C%20high-quality%20production%20setup%2C%20contemporary%20hip%20hop%20culture&width=300&height=300&seq=product002&orientation=squarish')"></div>
+                    <div class="p-4">
+                        <h3 class="font-semibold text-gray-900 mb-1">Hip Hop Drum Kit Vol. 3</h3>
+                        <p class="text-sm text-gray-600 mb-2">By DJ Phantom</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-lg font-bold text-primary">$19.99</span>
+                            <button class="bg-primary text-white px-4 py-2 !rounded-button text-sm font-medium hover:bg-blue-600 transition-colors whitespace-nowrap">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="bg-white border border-gray-200 rounded-xl overflow-hidden hover:shadow-lg transition-shadow">
+                    <div class="h-48 bg-cover bg-center" style="background-image: url('https://readdy.ai/api/search-image?query=music%20production%20masterclass%2C%20professional%20instructor%20teaching%2C%20modern%20educational%20setup%2C%20inspiring%20learning%20environment%2C%20high-tech%20studio%20classroom%2C%20contemporary%20music%20education%2C%20professional%20development&width=300&height=300&seq=product003&orientation=squarish')"></div>
+                    <div class="p-4">
+                        <h3 class="font-semibold text-gray-900 mb-1">Mixing Masterclass</h3>
+                        <p class="text-sm text-gray-600 mb-2">By Sarah Williams</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-lg font-bold text-primary">$149.99</span>
+                            <button class="bg-primary text-white px-4 py-2 !rounded-button text-sm font-medium hover:bg-blue-600 transition-colors whitespace-nowrap">
+                                Enroll Now
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="bg-white border border-gray-200 rounded-xl overflow-hidden hover:shadow-lg transition-shadow">
+                    <div class="h-48 bg-cover bg-center" style="background-image: url('https://readdy.ai/api/search-image?query=ambient%20electronic%20music%2C%20ethereal%20soundscapes%2C%20dreamy%20atmospheric%20visuals%2C%20soft%20lighting%2C%20peaceful%20music%20environment%2C%20modern%20ambient%20aesthetic%2C%20calming%20digital%20art%2C%20serene%20production%20setup&width=300&height=300&seq=product004&orientation=squarish')"></div>
+                    <div class="p-4">
+                        <h3 class="font-semibold text-gray-900 mb-1">Ambient Textures Pack</h3>
+                        <p class="text-sm text-gray-600 mb-2">By Luna Collective</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-lg font-bold text-primary">$24.99</span>
+                            <button class="bg-primary text-white px-4 py-2 !rounded-button text-sm font-medium hover:bg-blue-600 transition-colors whitespace-nowrap">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">Learn from the Best</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">Master your craft with courses designed by Grammy winners, platinum producers, and industry legends.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Course 1 -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-lg">
+                    <div class="relative h-48 bg-cover bg-center" style="background-image: url('https://readdy.ai/api/search-image?query=music%20production%20course%2C%20professional%20instructor%20at%20mixing%20console%2C%20modern%20studio%20environment%2C%20educational%20technology%2C%20inspiring%20learning%20atmosphere%2C%20high-end%20audio%20equipment%2C%20contemporary%20music%20education%20setup&width=400&height=300&seq=course001&orientation=landscape')">
+                        <div class="absolute top-4 left-4 bg-green-600 text-white px-3 py-1 rounded-full text-sm font-medium">Beginner</div>
+                        <div class="absolute bottom-4 right-4 bg-black/70 text-white px-3 py-1 rounded-full text-sm">12 Lessons</div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Music Production Fundamentals</h3>
+                        <p class="text-gray-600 mb-4">Learn the basics of music production, from DAW navigation to your first complete track.</p>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="text-2xl font-bold text-primary">$99</span>
+                            <div class="flex items-center text-yellow-500">
+                                <i class="ri-star-fill"></i>
+                                <span class="ml-1 text-gray-700">4.9 (234)</span>
+                            </div>
+                        </div>
+                        <button class="w-full bg-primary text-white py-3 !rounded-button font-semibold hover:bg-blue-600 transition-colors whitespace-nowrap">
+                            Start Course
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Course 2 -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-lg">
+                    <div class="relative h-48 bg-cover bg-center" style="background-image: url('https://readdy.ai/api/search-image?query=advanced%20mixing%20and%20mastering%20studio%2C%20professional%20audio%20engineer%20working%2C%20high-end%20studio%20monitors%2C%20complex%20mixing%20board%2C%20professional%20music%20production%20environment%2C%20sophisticated%20audio%20setup&width=400&height=300&seq=course002&orientation=landscape')">
+                        <div class="absolute top-4 left-4 bg-orange-600 text-white px-3 py-1 rounded-full text-sm font-medium">Advanced</div>
+                        <div class="absolute bottom-4 right-4 bg-black/70 text-white px-3 py-1 rounded-full text-sm">24 Lessons</div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Advanced Mixing & Mastering</h3>
+                        <p class="text-gray-600 mb-4">Professional techniques for polishing your tracks to industry standards.</p>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="text-2xl font-bold text-primary">$199</span>
+                            <div class="flex items-center text-yellow-500">
+                                <i class="ri-star-fill"></i>
+                                <span class="ml-1 text-gray-700">4.8 (156)</span>
+                            </div>
+                        </div>
+                        <button class="w-full bg-primary text-white py-3 !rounded-button font-semibold hover:bg-blue-600 transition-colors whitespace-nowrap">
+                            Start Course
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Course 3 -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-lg">
+                    <div class="relative h-48 bg-cover bg-center" style="background-image: url('https://readdy.ai/api/search-image?query=songwriting%20and%20composition%2C%20musician%20writing%20music%2C%20creative%20workspace%20with%20instruments%2C%20inspiring%20artistic%20environment%2C%20modern%20music%20creation%20setup%2C%20professional%20songwriter%20at%20work&width=400&height=300&seq=course003&orientation=landscape')">
+                        <div class="absolute top-4 left-4 bg-blue-600 text-white px-3 py-1 rounded-full text-sm font-medium">Intermediate</div>
+                        <div class="absolute bottom-4 right-4 bg-black/70 text-white px-3 py-1 rounded-full text-sm">18 Lessons</div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Songwriting & Composition</h3>
+                        <p class="text-gray-600 mb-4">Craft compelling melodies, lyrics, and arrangements that connect with audiences.</p>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="text-2xl font-bold text-primary">$149</span>
+                            <div class="flex items-center text-yellow-500">
+                                <i class="ri-star-fill"></i>
+                                <span class="ml-1 text-gray-700">4.9 (189)</span>
+                            </div>
+                        </div>
+                        <button class="w-full bg-primary text-white py-3 !rounded-button font-semibold hover:bg-blue-600 transition-colors whitespace-nowrap">
+                            Start Course
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Artist Submission Portal -->
+    <section class="py-20 bg-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">Ready to Get Signed?</h2>
+                <p class="text-xl text-gray-600">Submit your demo and join our roster of talented artists from around the world.</p>
+            </div>
+
+            <div class="bg-gray-50 rounded-2xl p-8">
+                <form class="space-y-6">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Artist Name</label>
+                            <input type="text" class="w-full px-4 py-3 border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent" placeholder="Your stage name">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Email Address</label>
+                            <input type="email" class="w-full px-4 py-3 border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent" placeholder="your@email.com">
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Genre</label>
+                            <select class="w-full px-4 py-3 border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent pr-8">
+                                <option>Select your genre</option>
+                                <option>Electronic</option>
+                                <option>Hip Hop</option>
+                                <option>Pop</option>
+                                <option>Rock</option>
+                                <option>R&B</option>
+                                <option>Other</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Location</label>
+                            <input type="text" class="w-full px-4 py-3 border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent" placeholder="City, Country">
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2">Upload Demo</label>
+                        <div class="border-2 border-dashed border-gray-300 rounded-lg p-8 text-center hover:border-primary transition-colors">
+                            <div class="w-12 h-12 mx-auto mb-4 flex items-center justify-center">
+                                <i class="ri-upload-cloud-line text-3xl text-gray-400"></i>
+                            </div>
+                            <p class="text-gray-600 mb-2">Drag and drop your files here, or click to browse</p>
+                            <p class="text-sm text-gray-500">MP3, WAV files up to 50MB each</p>
+                            <button type="button" class="mt-4 bg-primary text-white px-6 py-2 !rounded-button font-medium hover:bg-blue-600 transition-colors whitespace-nowrap">
+                                Choose Files
+                            </button>
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2">Tell us about yourself</label>
+                        <textarea rows="4" class="w-full px-4 py-3 border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent" placeholder="Share your musical journey, influences, and what makes you unique..."></textarea>
+                    </div>
+
+                    <div class="flex items-center">
+                        <input type="checkbox" id="terms" class="hidden">
+                        <label for="terms" class="flex items-center cursor-pointer">
+                            <div class="w-5 h-5 border-2 border-gray-300 rounded mr-3 flex items-center justify-center checkbox-custom">
+                                <i class="ri-check-line text-white text-sm hidden"></i>
+                            </div>
+                            <span class="text-sm text-gray-600">I agree to the Terms of Service and Privacy Policy</span>
+                        </label>
+                    </div>
+
+                    <button type="submit" class="w-full bg-primary text-white py-4 !rounded-button font-semibold text-lg hover:bg-blue-600 transition-colors whitespace-nowrap">
+                        Submit Demo
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Company Info -->
+                <div>
+                    <h3 class="text-2xl font-['Pacifico'] text-primary mb-4">Tybu Global</h3>
+                    <p class="text-gray-400 mb-6">Empowering artists worldwide with premium sounds, world-class education, and industry connections.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-10 h-10 bg-gray-800 rounded-lg flex items-center justify-center hover:bg-primary transition-colors">
+                            <i class="ri-facebook-fill"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-gray-800 rounded-lg flex items-center justify-center hover:bg-primary transition-colors">
+                            <i class="ri-twitter-fill"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-gray-800 rounded-lg flex items-center justify-center hover:bg-primary transition-colors">
+                            <i class="ri-instagram-fill"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-gray-800 rounded-lg flex items-center justify-center hover:bg-primary transition-colors">
+                            <i class="ri-youtube-fill"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Browse Music</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Sound Packs</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Online Courses</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Submit Demo</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Artist Portal</a></li>
+                    </ul>
+                </div>
+
+                <!-- Support -->
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Support</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Help Center</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Contact Us</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Licensing</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Refund Policy</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">System Status</a></li>
+                    </ul>
+                </div>
+
+                <!-- Newsletter -->
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Stay Updated</h4>
+                    <p class="text-gray-400 mb-4">Get the latest releases, exclusive content, and industry news.</p>
+                    <div class="flex">
+                        <input type="email" placeholder="Enter your email" class="flex-1 px-4 py-3 bg-gray-800 border border-gray-700 rounded-l-lg focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent text-sm">
+                        <button class="bg-primary text-white px-6 py-3 rounded-r-lg hover:bg-blue-600 transition-colors whitespace-nowrap">
+                            Subscribe
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-800 mt-12 pt-8">
+                <div class="flex flex-col md:flex-row justify-between items-center">
+                    <div class="flex items-center space-x-6 mb-4 md:mb-0">
+                        <span class="text-gray-400">Payment Methods:</span>
+                        <div class="flex space-x-3">
+                            <div class="w-8 h-8 flex items-center justify-center">
+                                <i class="ri-visa-fill text-xl"></i>
+                            </div>
+                            <div class="w-8 h-8 flex items-center justify-center">
+                                <i class="ri-mastercard-fill text-xl"></i>
+                            </div>
+                            <div class="w-8 h-8 flex items-center justify-center">
+                                <i class="ri-paypal-fill text-xl"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flex items-center space-x-6 text-gray-400 text-sm">
+                        <a href="#" class="hover:text-white transition-colors">Privacy Policy</a>
+                        <a href="#" class="hover:text-white transition-colors">Terms of Service</a>
+                        <span>&copy; 2025 Tybu Global. All rights reserved.</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script id="checkbox-functionality">
+        document.addEventListener('DOMContentLoaded', function() {
+            const checkboxes = document.querySelectorAll('input[type="checkbox"]');
+
+            checkboxes.forEach(checkbox => {
+                const label = checkbox.nextElementSibling;
+                const checkIcon = label.querySelector('.checkbox-custom i');
+                const checkboxCustom = label.querySelector('.checkbox-custom');
+
+                checkbox.addEventListener('change', function() {
+                    if (this.checked) {
+                        checkboxCustom.classList.add('bg-primary', 'border-primary');
+                        checkboxCustom.classList.remove('border-gray-300');
+                        checkIcon.classList.remove('hidden');
+                    } else {
+                        checkboxCustom.classList.remove('bg-primary', 'border-primary');
+                        checkboxCustom.classList.add('border-gray-300');
+                        checkIcon.classList.add('hidden');
+                    }
+                });
+            });
+        });
+    </script>
+
+    <script id="category-tabs-functionality">
+        document.addEventListener('DOMContentLoaded', function() {
+            const tabButtons = document.querySelectorAll('.flex.bg-gray-100 button');
+
+            tabButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    tabButtons.forEach(btn => {
+                        btn.classList.remove('bg-primary', 'text-white');
+                        btn.classList.add('text-gray-600');
+                    });
+
+                    this.classList.add('bg-primary', 'text-white');
+                    this.classList.remove('text-gray-600');
+                });
+            });
+        });
+    </script>
+</body>
+
+</html>
